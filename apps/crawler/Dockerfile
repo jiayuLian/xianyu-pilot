@@ -13,7 +13,7 @@ RUN npm run build \
 
 # Keep the Playwright runtime and browser version exactly aligned with the
 # package lock. The final process runs as the image's unprivileged pwuser.
-FROM mcr.microsoft.com/playwright:v1.61.1-noble@sha256:5b8f294aff9041b7191c34a4bab3ac270157a28774d4b0660e9743297b697e48
+FROM mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
 
 ENV NODE_ENV=production \
     HOME=/home/pwuser \
